@@ -4,6 +4,6 @@
 * 张继章
 * 刘一凡
 * 胡世宇
-Welcome to the Announcement wiki!
-And the time is now 2017/04/14!
-Remember 短暂的激情是不值钱的，只有持久的激情才是赚钱的！
+## Welcome to the Announcement wiki!
+## And the time is now 2017/04/14!
+## Remember 短暂的激情是不值钱的，只有持久的激情才是赚钱的！
